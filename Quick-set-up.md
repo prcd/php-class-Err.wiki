@@ -2,7 +2,7 @@
 Create a directory for the log file and add an empty file called errors.txt. Ensure file has write permissions.
 
 **2.**
-Initialise as early as possible. The minimum required parameters is the log directory path.
+Initialise as early as possible. The only required parameter is the log directory path.
 
 ```php
 include '/path/to/Err.php';
