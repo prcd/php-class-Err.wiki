@@ -1,0 +1,25 @@
+### Guides
+
+[Quick start](home)  
+
+### Methods
+
+[addLogData()](addLogData())  
+[extract()](extract())  
+[getClassErrorName()](getClassErrorName())  
+[getPhpErrorName()](getPhpErrorName())  
+[getType()](getType())  
+[logErrors()](logErrors())  
+[init()](init())  
+[setFatalActionCustom()](setFatalActionCustom())  
+[setFatalActionDevelopment()](setFatalActionDevelopment())  
+[setFatalActionProduction()](setFatalActionProduction())  
+[setFatalActionSilent()](setFatalActionSilent())  
+[setMode()](setMode())  
+[setTimestamp()](setTimestamp())  
+[triggerFatal()](triggerFatal())  
+[triggerMajor()](triggerMajor())  
+[triggerMinor()](triggerMinor())  
+[_handleError()](_handleError())  
+[_handleException()](_handleException())  
+[_shutdownFunction()](_shutdownFunction())  
