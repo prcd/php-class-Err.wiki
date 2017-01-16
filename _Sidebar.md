@@ -1,6 +1,6 @@
 ### Guides
 
-[Quick start](home)  
+[Quick set up](home)  
 
 ### Methods
 
