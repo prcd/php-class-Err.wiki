@@ -1,3 +1,5 @@
+[Home](Home)  
+
 ### Guides
 
 [Quick set up](Quick-set-up)  
