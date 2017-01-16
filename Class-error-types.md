@@ -25,7 +25,7 @@ Any other error is considered fatal.
 
 ## Overriding default values
 
-On initialisation, submit the parameters `errors_minor` and `errors_major` to override the default values. The following errors may be submitted (any other value will result in an Exception),
+On initialisation, submit the parameters `errors_minor` and `errors_major` to override the default values. The following constants may be submitted (any other value will result in an Exception),
 
 * `E_WARNING`
 * `E_NOTICE`
