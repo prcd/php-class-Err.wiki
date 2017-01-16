@@ -1,6 +1,7 @@
 ### Guides
 
 [Quick set up](Quick-set-up)  
+[Class error types](Class-error-types)  
 
 ### Methods
 
