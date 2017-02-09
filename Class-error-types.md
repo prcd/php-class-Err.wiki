@@ -1,6 +1,6 @@
 ## Error types
 
-Errors are categorised into three types: minor, major and fatal.
+PHP's errors are categorised into three types: minor, major and fatal.
 
 * Minor errors are ignored (not logged) if no other error types occur
 * If a major error occurs *all* errors are logged silently in the defined log file
@@ -20,8 +20,8 @@ By default, PHP errors are categorised as follows,
   * `E_USER_WARNING`
   * `E_DEPRECATED`
   * `E_USER_DEPRECATED`
-
-Any other error is considered fatal.
+* fatal
+  * Any error not listed above
 
 ## Overriding default values
 
