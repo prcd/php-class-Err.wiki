@@ -1,4 +1,4 @@
-## Class error types
+## Error types
 
 PHP's errors are categorised into three types: minor, major and fatal.
 
