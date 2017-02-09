@@ -42,7 +42,7 @@ If an error is defined for both minor and major, the error will be treated as ma
 
 ## Examples
 
-Setting the default values,
+Set the default values,
 
 ```php
 $parameters = [
@@ -51,7 +51,7 @@ $parameters = [
 );
 ```
 
-Logging all errors (nothing is categorised as minor),
+Log all errors (nothing is categorised as minor),
 
 ```php
 $parameters = [
