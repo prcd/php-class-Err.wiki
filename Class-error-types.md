@@ -3,8 +3,8 @@
 PHP's errors are categorised into three types: minor, major and fatal.
 
 * Minor errors are ignored (not logged) if no other error types occur
-* If a major error occurs *all* errors are logged silently in the defined log file
-* Any other error (fatal) causes the application to terminate, the final action depends on parameter settings
+* If a major error occurs all errors (including minor) are logged silently
+* Any other error (fatal) causes the application to terminate
 
 ## Default PHP error categorisation
 
